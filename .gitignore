@@ -25,5 +25,7 @@
 !/agents/greedy_agent.py
 !/agents/human_agent.py
 !/agents/student_agent.py
+!/agents/alphabeta_agent.py
+!/agents/mcts_agent.py
 
 !/game_rules.txt
